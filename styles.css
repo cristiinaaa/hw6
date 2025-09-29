@@ -1,0 +1,56 @@
+/* Shared site styles for HW6 */
+:root {
+  --header: rgb(208, 172, 243);
+  --nav:    rgb(144, 190, 248);
+  --footer: rgb(246, 178, 231);
+  --text:   #111;
+  --bg:     #fff;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Global layout (still table for structure) */
+table.layout { width: 100%; border-collapse: collapse; }
+table.layout, table.layout td { border: none; }
+
+/* Wrappers */
+.header {
+  padding: 16px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  background: var(--header);
+}
+.nav {
+  width: 220px;
+  padding: 12px;
+  background: var(--nav);
+}
+.main { padding: 16px; }
+.footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 0.95rem;
+  background: var(--footer);
+}
+
+/* Navigation menu */
+.menu { list-style: none; padding: 0; margin: 0; text-align: center; }
+.menu li { margin: 8px 0; }
+.menu a { text-decoration: none; color: inherit; }
+.menu a:hover { text-decoration: underline; }
+
+/* Sections */
+section { margin: 0 0 32px 0; }
+.back { display: inline-block; margin-top: 12px; }
+
+/* Inner table (with borders) */
+table.inner { border-collapse: collapse; width: 100%; max-width: 720px; }
+table.inner th, table.inner td { border: 1px solid #333; padding: 8px; text-align: left; }
+table.inner th { background: #f1f1f1; }
